@@ -9,7 +9,7 @@ A análise foi consolidada em um dashboard interativo no Tableau e uma apresenta
 Este projeto é composto por três entregas principais:
 
 1.  **Dashboard Interativo (Tableau Public)**: Um painel interativo que permite explorar os dados e os insights da análise.
-    -   **Link para o Dashboard:** [Análise de vídeos em alta no YouTube](https://public.tableau.com/app/profile/jules.bomfim/viz/AnlisedevdeosemaltaYouTube/AnlisedevdeosemaltaYouTube)
+    -   **Link para o Dashboard:** [Análise de vídeos em alta no YouTube](https://public.tableau.com/app/profile/jules.bomfim.mangueira/viz/ProjetoTripleten/AnlisedevdeosemaltanoYouTube?publish=yes)
 
 2.  **Apresentação em PDF**: Um documento que resume o contexto do projeto, a metodologia, os principais achados e as recomendações estratégicas. O arquivo está incluído neste repositório.
     -   `Apresentação da Análise de vídeos em alta no YouTube.pdf`
